@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int a=30;
-    cout<<"The vale of a is"<<a<<endl;
+    int num=30;
+    cout<<"The vale of a is"<<num<<endl;
     return 0;
 }
